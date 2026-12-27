@@ -4,7 +4,7 @@ A peaceful, nature-inspired 3D mobile stacking game built with **Three.js / WebG
 
 ## Download Android APK
 
-- **Latest Release APK:** [Download Timber.apk (v1.0.0)](https://github.com/firoz007852/timber-3d-stack/releases/latest/download/Timber.apk)
+- **Latest Release APK:** [Download Timber.apk (v1.0.0)](https://github.com/firoz007852/timber-3d-stack/raw/main/downloads/Timber.apk)
 - **Direct Repo Copy:** [`downloads/Timber.apk`](./downloads/Timber.apk)
 
 *Android 7.0+ (API 24+), ~502 KB, offline-ready, portrait fullscreen, hardware-accelerated WebGL.*
